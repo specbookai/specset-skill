@@ -1,8 +1,10 @@
 {
   "mcpServers": {
     "specset": {
-      "type": "http",
-      "url": "https://app.specset.com/mcp"
+      "command": "specset",
+      "args": [
+        "mcp"
+      ]
     }
   }
 }

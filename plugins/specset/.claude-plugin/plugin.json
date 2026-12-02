@@ -1,7 +1,7 @@
 {
   "name": "specset",
   "version": "2.3.1",
-  "description": "Search and manage Specset construction project data — specs, drawings, submittals, RFIs, documents, and closeout — with skills and MCP tools. Set up projects, chat with project agents, and administer your org. The skills install the specset CLI on first use for file transfers and record changes.",
+  "description": "Drive Specset via the specset CLI — search specs and drawings, set up projects, manage submittals, RFIs, and closeout data, chat with project agents, and administer your org. Supports browser and device-code sign-in; installs the CLI on first use.",
   "author": {
     "name": "Specset",
     "email": "support@specset.com",
